@@ -1,0 +1,1 @@
+[WORKER TASK] Pantauan bounty make.fun — jalan tiap 40 menit. Kerjakan bounty baru yang memenuhi syarat; diam kalau tidak ada yang layak.
